@@ -1,0 +1,11 @@
+flask
+gunicorn
+blinker
+certifi
+charset-normalizer
+idna
+importlib_metadata
+requests
+urllib3
+websocket-client
+zipp
