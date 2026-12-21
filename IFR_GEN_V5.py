@@ -127,12 +127,15 @@ def require_csrf():
 @app.route("/login")
 def login():
 
+    global CLIENT_SECRET
+
+    CLIENT_SECRET = os.environ.get(
+        "DISCORD_CLIENT_SECRET", ""
+    ).strip()
+
     if not CLIENT_SECRET:
-        return (
-            "Please configure your Discord "
-            "Client Secret in Mu.",
-            503
-        )
+        return "TEST 2026: SECRET MISSING", 503
+
 
     state = secrets.token_urlsafe(32)
 
