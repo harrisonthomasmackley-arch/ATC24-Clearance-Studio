@@ -40,7 +40,6 @@ CLIENT_ID = "1583503917323386982"
 CLIENT_SECRET = os.environ.get("DISCORD_CLIENT_SECRET", "").strip()
 
 print("DISCORD SECRET CONFIGURED:", bool(CLIENT_SECRET), flush=True)
-)
 
 REDIRECT_URI = "https://atc24-clearance-studio.onrender.com/callback"
 
